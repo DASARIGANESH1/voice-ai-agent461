@@ -1,0 +1,42 @@
+{
+  "note": "All mock data. Visit dates are generated as tomorrow (today+1) at seed time.",
+  "technicians": [
+    {"id": 1, "name": "Arun Kumar", "skills": "washing machine, fridge"},
+    {"id": 2, "name": "Priya Sharma", "skills": "AC, geyser"},
+    {"id": 3, "name": "Rohit Verma", "skills": "microwave, washing machine"}
+  ],
+  "customers": [
+    {"id": 1, "name": "Meera Nair", "phone": "+91-9000000001"},
+    {"id": 2, "name": "Suresh Patel", "phone": "+91-9000000002"},
+    {"id": 3, "name": "Kavita Singh", "phone": "+91-9000000003"},
+    {"id": 4, "name": "Imran Khan", "phone": "+91-9000000004"},
+    {"id": 5, "name": "Anita Desai", "phone": "+91-9000000005"},
+    {"id": 6, "name": "Rajesh Iyer", "phone": "+91-9000000006"},
+    {"id": 7, "name": "Sunita Rao", "phone": "+91-9000000007"},
+    {"id": 8, "name": "Vikram Mehta", "phone": "+91-9000000008"},
+    {"id": 9, "name": "Deepa Verma", "phone": "+91-9000000009"},
+    {"id": 10, "name": "Arjun Malhotra", "phone": "+91-9000000010"},
+    {"id": 11, "name": "Farhan Sheikh", "phone": "+91-9000000011"},
+    {"id": 12, "name": "Lakshmi Prasad", "phone": "+91-9000000012"},
+    {"id": 13, "name": "Manoj Gupta", "phone": "+91-9000000013"},
+    {"id": 14, "name": "Priya Nair", "phone": "+91-9000000014"}
+  ],
+  "visits": [
+    {"id": 1, "customer_id": 1, "technician_id": 1, "time_slot": "09:00-11:00", "problem": "washing machine leakage", "landmark": "Bus Stand"},
+    {"id": 2, "customer_id": 2, "technician_id": 2, "time_slot": "09:00-11:00", "problem": "AC cooling issue", "landmark": "City Mall"},
+    {"id": 3, "customer_id": 3, "technician_id": 1, "time_slot": "11:00-13:00", "problem": "fridge not cooling", "landmark": "Station Road"},
+    {"id": 4, "customer_id": 4, "technician_id": 2, "time_slot": "11:00-13:00", "problem": "geyser not heating", "landmark": "MG Road"},
+    {"id": 5, "customer_id": 5, "technician_id": 1, "time_slot": "14:00-16:00", "problem": "microwave not heating", "landmark": "City Mall"},
+    {"id": 6, "customer_id": 6, "technician_id": 2, "time_slot": "14:00-16:00", "problem": "fridge compressor issue", "landmark": "Station Road"},
+    {"id": 7, "customer_id": 7, "technician_id": 3, "time_slot": "09:00-11:00", "problem": "washing machine noise", "landmark": "Lake View Park"},
+    {"id": 8, "customer_id": 8, "technician_id": 3, "time_slot": "11:00-13:00", "problem": "AC water leakage", "landmark": "MG Road"},
+    {"id": 9, "customer_id": 9, "technician_id": 3, "time_slot": "14:00-16:00", "problem": "geyser noise", "landmark": "MG Road"},
+    {"id": 10, "customer_id": 10, "technician_id": 2, "time_slot": "16:00-18:00", "problem": "microwave display issue", "landmark": "Lake View Park"}
+  ],
+  "waiting_list": [
+    {"id": 1, "customer_id": 11, "requested_slot": "11:00-13:00", "problem": "fridge temperature issue", "landmark": "Bus Stand"},
+    {"id": 2, "customer_id": 12, "requested_slot": "16:00-18:00", "problem": "washing machine not draining", "landmark": "Station Road"},
+    {"id": 3, "customer_id": 13, "requested_slot": "09:00-11:00", "problem": "AC filter cleaning", "landmark": "City Mall"},
+    {"id": 4, "customer_id": 14, "requested_slot": "14:00-16:00", "problem": "geyser leakage", "landmark": "Lake View Park"}
+  ]
+}
