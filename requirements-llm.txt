@@ -1,0 +1,4 @@
+# Optional LLM provider packages. Install only for the provider whose key
+# you set in .env (Gemini/Groq). Without them the offline extractor is used.
+langchain-groq>=0.2
+langchain-google-genai>=2

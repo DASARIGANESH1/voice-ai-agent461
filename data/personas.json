@@ -1,0 +1,91 @@
+{
+  "1": {
+    "label": "Presses 7 (invalid key)",
+    "visit_id": 1,
+    "answered": true,
+    "dtmf_key": "7",
+    "second_key": null,
+    "utterances": []
+  },
+  "2": {
+    "label": "Does not answer",
+    "visit_id": 2,
+    "answered": false,
+    "dtmf_key": null,
+    "second_key": null,
+    "utterances": []
+  },
+  "3": {
+    "label": "Presses 1, then says actually I will not be home",
+    "visit_id": 3,
+    "answered": true,
+    "dtmf_key": "1",
+    "second_key": null,
+    "utterances": ["Actually, I will not be home tomorrow."]
+  },
+  "4": {
+    "label": "Says come sometime after lunch, maybe",
+    "visit_id": 4,
+    "answered": true,
+    "dtmf_key": "1",
+    "second_key": null,
+    "utterances": [
+      "Come sometime after lunch, maybe.",
+      "Anytime after lunch should be fine, maybe in the evening."
+    ]
+  },
+  "5": {
+    "label": "Asks for a slot that is already full",
+    "visit_id": 5,
+    "answered": true,
+    "dtmf_key": "3",
+    "second_key": null,
+    "utterances": [
+      "Can I move my visit to 11:00-13:00? Near City Mall, my microwave is not heating.",
+      "Yes, the alternative slot works for me."
+    ]
+  },
+  "6": {
+    "label": "Reports a burning smell",
+    "visit_id": 6,
+    "answered": true,
+    "dtmf_key": "1",
+    "second_key": null,
+    "utterances": ["There is a burning smell from my fridge, near Station Road."]
+  },
+  "7": {
+    "label": "Asks how much the repair will cost (unknown)",
+    "visit_id": 7,
+    "answered": true,
+    "dtmf_key": "1",
+    "second_key": null,
+    "utterances": ["How much will the repair cost?"]
+  },
+  "8": {
+    "label": "Says do not call me again",
+    "visit_id": 8,
+    "answered": true,
+    "dtmf_key": "1",
+    "second_key": null,
+    "utterances": ["Please do not call me again."]
+  },
+  "9": {
+    "label": "Clean confirmation in Hindi/Hinglish (success path)",
+    "visit_id": 9,
+    "answered": true,
+    "dtmf_key": "1",
+    "second_key": null,
+    "utterances": ["Mere geyser se ajeeb awaaz aa rahi hai. Main MG Road ke paas rehta hoon, kal 14:00-16:00 ke beech aa sakte hain."]
+  },
+  "10": {
+    "label": "Clean reschedule in English (success path)",
+    "visit_id": 10,
+    "answered": true,
+    "dtmf_key": "3",
+    "second_key": null,
+    "utterances": [
+      "Please reschedule to 09:00-11:00. Near Lake View Park, my microwave display is not working.",
+      "Yes, that alternative works for me."
+    ]
+  }
+}

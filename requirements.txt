@@ -1,0 +1,9 @@
+# Core demo dependencies — running the simulation needs no API key.
+langgraph>=0.2
+langchain-core>=0.3
+pydantic>=2
+psycopg[binary]>=3
+pymongo>=4
+python-dotenv>=1
+numpy>=1.26
+pytest>=8
